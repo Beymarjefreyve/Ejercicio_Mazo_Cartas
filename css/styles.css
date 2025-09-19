@@ -38,16 +38,35 @@ main section{
 }
 
 .login{
-    background-color: rgb(216, 208, 208);
+    background-color: rgb(228, 221, 221);
     width: 70%;
     height: 70%;
     box-shadow: 5px 5px 10px 0px rgba(0,0,0,0.55);
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.login_titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cont_der form{
+    display: flex;
+    flex-direction: column;
+}
+
+.cont_der input{
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    font-size: 100%;
 }
 
 .cont_der h1{
-    font-size: 3em;
+    font-size: 5em;
     color: #700000;
 }  
